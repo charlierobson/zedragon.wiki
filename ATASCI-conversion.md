@@ -12,7 +12,15 @@ Steps to produce converted source tree:
 * Obtain MONO
 * Compile the tool
   * MCS .\tools\converter\atasciiconvert.cs
+* Unzip the source archive such that a folder exists with the following structure:
+  * .\zedragon\source-conversion\original\disk1\*
+  * .\zedragon\source-conversion\original\disk2\*
+  * .\zedragon\source-conversion\original\disk3\*
+  * .\zedragon\source-conversion\original\disk4\*
 * Open a command prompt in .\zedragon\source-conversion
 * Execute converter.bat
-
-The output should be the converted source in the 'converted' folder.
+* The output should be the converted source in the 'converted' folder.
+  * .\zedragon\source-conversion\converted\disk1\*
+  * .\zedragon\source-conversion\converted\disk2\*
+  * .\zedragon\source-conversion\converted\disk3\*
+  * .\zedragon\source-conversion\converted\disk4\*
