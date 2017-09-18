@@ -15,3 +15,4 @@ Steps to produce converted source tree:
 * Open a command prompt in .\zedragon\source-conversion
 * Execute converter.bat
 
+The output should be the converted source in the 'converted' folder.
