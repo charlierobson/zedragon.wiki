@@ -1,4 +1,4 @@
-ZEDRAGON is a version of the classic game '[Sea Dragon](https://en.wikipedia.org/wiki/Sea_Dragon_(video_game))' for a suiatably expanded Sinclair ZX81.
+ZEDRAGON is a version of the classic game '[Sea Dragon](https://en.wikipedia.org/wiki/Sea_Dragon_(video_game))' for a suitably expanded Sinclair ZX81.
 
 It is based on the Atari version by Russ Wetmore. Russ kindly released the source and graphics assets into the public domain and, being a huge fan of the game, I just had to make a version.
 
